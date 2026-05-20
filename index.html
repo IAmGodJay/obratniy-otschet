@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ОБРАТНЫЙ ОТСЧЕТ | ПОЛНАЯ ВЕРСИЯ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    
+    
+    <section class="hero">
+        <h1>ОБРАТНЫЙ ОТСЧЕТ</h1>
+        <p>Зависимость не приходит с войной. Она забирает смысл постепенно.<br>Посмотри правде в глаза, пока не стало слишком поздно.</p>
+        <a href="gallery.html" class="gallery-btn">📷 ГАЛЕРЕЯ РЕАЛЬНОСТИ</a>
+        <div class="scroll-hint">▼ ЛИСТАЙ ВНИЗ ▼</div>
+    </section>
+
+    <div class="stage-marker">ЭТАП 0: ПЕРВЫЙ РАЗ</div>
+
+    
+    <section id="first-use">
+        <h2>ПОЧЕМУ ТЫ РЕШИЛСЯ?</h2>
+        <p>Выбери свою причину. Система покажет, чем она оборачивается.</p>
+        <div class="interactive-block">
+            <div class="reason-grid">
+                <button class="reason-btn" onclick="showReality('company')">«За компанию»</button>
+                <button class="reason-btn" onclick="showReality('stress')">«От стресса»</button>
+                <button class="reason-btn" onclick="showReality('curiosity')">«Любопытство»</button>
+                <button class="reason-btn" onclick="showReality('fitin')">«Чтобы быть своим»</button>
+            </div>
+            <div id="reality-box" class="reason-reality"></div>
+        </div>
+    </section>
+
+    <div class="stage-marker">ЭТАП 1: РЕГУЛЯРНОСТЬ</div>
+
+    
+    <section id="uk-rf">
+        <h2>УК РФ 228 / 228.1</h2>
+        <p>Ты думаешь, что тебя не поймают. Но статистика говорит иначе. Попробуй посчитать цену своей свободы.</p>
+        <div class="interactive-block calculator-ui">
+            <label>ВЕС (ГРАММЫ): <span id="weightVal" style="color:var(--accent-red)">0.5</span> г</label>
+            <input type="range" id="weightSlider" min="0.1" max="20" step="0.1" value="0.5">
+            <div class="result-box">
+                <div class="stat-row"><span>РОЛЬ:</span> <span id="roleRes">Для себя</span></div>
+                <div class="stat-row"><span>СТАТЬЯ:</span> <span id="articleRes">228 ч.1</span></div>
+                <div class="stat-row"><span>РЕАЛЬНЫЙ СРОК:</span> <span id="termRes">До 3 лет</span></div>
+                <div class="stat-row"><span>ГДЕ:</span> <span id="placeRes">СИЗО / Колония-поселение</span></div>
+                <div id="consequenceText" class="consequence-text">Это не "просто штраф". Это судимость. Твоя карьера закончилась, не начавшись. Родители узнают из протокола.</div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="price-calc">
+        <h2>ФИНАНСОВЫЙ СЛИВ</h2>
+        <p>Наркотики не бесплатны. Двигай ползунки и смотри, куда утекает твоя жизнь.</p>
+        <div class="interactive-block price-ui">
+            <div class="price-slider-group">
+                <label>ГРАММ В МЕСЯЦ: <span id="gMonth">2</span> г</label>
+                <input type="range" id="sliderGrams" min="0.5" max="30" step="0.5" value="2">
+            </div>
+            <div class="price-slider-group">
+                <label>ЦЕНА ЗА ГРАММ: <span id="gPrice">5000</span> ₽</label>
+                <input type="range" id="sliderPrice" min="1000" max="15000" step="500" value="5000">
+            </div>
+            <div class="price-results">
+                <div class="price-box">ЗА ГОД <span id="costYear">120 000</span></div>
+                <div class="price-box">ЗА 3 ГОДА <span id="cost3Year">360 000</span></div>
+                <div class="price-box">ЗА 5 ЛЕТ <span id="cost5Year">600 000</span></div>
+            </div>
+            <div id="altPurchases" class="alt-purchases">Эти деньги могли стать: первым взносом на квартиру, подержанным авто или годовым обучением. Сейчас это — пепел в легких.</div>
+        </div>
+    </section>
+
+    
+    <section id="rhythm">
+        <h2>РИТМ СИСТЕМЫ</h2>
+        <p>Двигай ползунок. Смотри, как гаснет сигнал твоего тела.</p>
+        <div class="interactive-block rhythm-ui">
+            <input type="range" id="rhythmSlider" min="0" max="100" value="0">
+            <div style="display:flex; justify-content:space-between; margin-top:10px; font-size:0.8rem; color:#666;">
+                <span>НАЧАЛО</span><span>ТОЛЕРАНТНОСТЬ</span><span>КОНЕЦ</span>
+            </div>
+            <div id="rhythmStatus" style="margin-top:20px; font-weight:bold; color:#fff;">"Я контролирую. Это просто отдых." [Фаза: Отрицание]</div>
+            <div id="bioChemText" class="brain-chem-box">Дофаминовый всплеск. Мозг помнит радость от обычной жизни. Контроль еще при тебе.</div>
+        </div>
+    </section>
+
+    <div class="stage-marker">ЭТАП 2: ПОТЕРЯ КОНТРОЛЯ</div>
+
+    
+    <section id="myths">
+        <h2>МИФЫ, КОТОРЫЕ УБИВАЮТ</h2>
+        <p>Твой мозг обманывает тебя. Вот правда, которую ты прячешь.</p>
+        <div class="myth-card"><div class="myth-title">«Я могу бросить в любой момент»</div><div class="truth-text">Нет, не можешь. Твоя префронтальная кора отключена химически. Ты не можешь силой воли остановить сердцебиение. Так же ты не можешь просто «захотеть» и бросить.</div></div>
+        <div class="myth-card"><div class="myth-title">«Легкие наркотики безопасны»</div><div class="truth-text">Синтетические каннабиноиды вызывают психозы быстрее героина. Ты теряешь связь с реальностью и получаешь шизофрению в подарок.</div></div>
+        <div class="myth-card"><div class="myth-title">«Я контролирую дозу»</div><div class="truth-text">Чистота вещества неизвестна. Одна партия может быть в 10 раз сильнее. Это русская рулетка, где в каждом патроне пуля.</div></div>
+    </section>
+
+    
+    <section id="choice-sim">
+        <h2>СИМУЛЯТОР ВЫБОРА</h2>
+        <p>У тебя осталось 15 минут до встречи. Дилер пишет. Что делаешь?</p>
+        <div class="interactive-block choice-sim">
+            <div class="choice-options">
+                <button class="choice-btn" onclick="simulateChoice('buy')">Купить. "Последний раз"</button>
+                <button class="choice-btn" onclick="simulateChoice('ignore')">Игнорировать и уснуть</button>
+                <button class="choice-btn" onclick="simulateChoice('call')">Позвонить близкому/врачу</button>
+                <button class="choice-btn" onclick="simulateChoice('run')">Выйти из дома без телефона</button>
+            </div>
+            <div id="choiceResult" class="choice-result"></div>
+        </div>
+    </section>
+
+    
+    <section id="anatomy">
+        <h2>АНАТОМИЯ ЛОМКИ</h2>
+        <p>Это не просто «поболит живот». Это бунт организма, который забыл, как работать без допинга.</p>
+        <div class="timeline-grid">
+            <div class="timeline-item"><div class="timeline-time">0–12 ЧАСОВ</div><p>Тревога. Зрачки расширены. Ты не можешь усидеть на месте. Одна мысль: «Где взять?».</p></div>
+            <div class="timeline-item"><div class="timeline-time">12–24 ЧАСА</div><p>Пот льет градом. Бессонница. Глаза слезятся от света. Начинается озноб, который не согреть одеялом.</p></div>
+            <div class="timeline-item"><div class="timeline-time">24–48 ЧАСОВ</div><p>Боль в костях. Мышцы сводит судорогой. Желудок выворачивает. Температура скачет.</p></div>
+            <div class="timeline-item"><div class="timeline-time">72+ ЧАСА</div><p>Депрессия. Суицидальные мысли. Мозг требует дозу любой ценой. Организм ест сам себя.</p></div>
+        </div>
+    </section>
+
+    <div class="stage-marker">ЭТАП 3: КОНЕЦ</div>
+
+    
+    <section id="chronology">
+        <h2>ХРОНОЛОГИЯ РАЗРУШЕНИЯ</h2>
+        <p>Кликни на точку. Прочитай свой прогноз.</p>
+        <div class="interactive-block">
+            <div class="chrono-tabs">
+                <button class="chrono-btn active" onclick="showChrono(0)">0-6 МЕС</button>
+                <button class="chrono-btn" onclick="showChrono(1)">1-2 ГОДА</button>
+                <button class="chrono-btn" onclick="showChrono(2)">3-5 ЛЕТ</button>
+                <button class="chrono-btn" onclick="showChrono(3)">5+ ЛЕТ</button>
+            </div>
+            <div class="chrono-content" id="chronoDisplay">
+                <h3 id="chronoTitle">0 - 6 МЕСЯЦЕВ</h3>
+                <p id="chronoDesc">Эйфория обманчива. Мозг срезает чувствительность. Появляются пробелы в памяти.</p>
+                <div class="relatives-voice"><span>Голос близких:</span> <span id="chronoVoice">"Он просто устал". "Почему он стал таким раздражительным?". Они еще верят. Это последнее время, когда они на твоей стороне.</span></div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="face">
+        <h2>ЛИЦО ЗАВИСИМОСТИ</h2>
+        <p>Зеркало не врет. Кликни на часть тела.</p>
+        <div class="face-grid">
+            <div class="face-part" onclick="toggleFaceCheck('eyes')"><h4>ГЛАЗА</h4><p>Стеклянный взгляд. Темные круги.</p><div id="q-eyes" class="checklist-q">Зрачки не реагируют на свет? Взгляд пустой?<br><button class="action-btn" style="border-color:#fff; color:#fff; margin-top:10px;" onclick="showFaceRes('eyes', event)">Да</button></div><div id="res-eyes" class="checklist-res">Поражение ЦНС. Нервная система не управляет рефлексами.</div></div>
+            <div class="face-part" onclick="toggleFaceCheck('skin')"><h4>КОЖА</h4><p>Серый оттенок. Гнойники.</p><div id="q-skin" class="checklist-q">Высыпания не проходят? Кожа серая после душа?<br><button class="action-btn" style="border-color:#fff; color:#fff; margin-top:10px;" onclick="showFaceRes('skin', event)">Да</button></div><div id="res-skin" class="checklist-res">Иммунитет упал до нуля. Организм не борется с инфекциями.</div></div>
+            <div class="face-part" onclick="toggleFaceCheck('body')"><h4>ТЕЛО</h4><p>Скачки веса. Тремор.</p><div id="q-body" class="checklist-q">Похудел на 5+ кг без диет? Или отекаешь?<br><button class="action-btn" style="border-color:#fff; color:#fff; margin-top:10px;" onclick="showFaceRes('body', event)">Да</button></div><div id="res-body" class="checklist-res">Отказ почек/печени. Тело гниет изнутри.</div></div>
+        </div>
+    </section>
+
+    <div class="stage-marker">ВЫХОД</div>
+
+    
+    <section id="survival">
+        <h2>ИНСТРУКЦИЯ ПО ВЫЖИВАНИЮ</h2>
+        <p>Ты в тупике. Но выход есть. Алгоритм действий.</p>
+        <div class="survival-step">
+            <h3>1. Признай проблему</h3><p>Скажи вслух: «Я зависим». Это больно, но это единственный шаг к лечению.</p>
+            <button class="action-btn" onclick="survivalAction(this, 'Самый сложный шаг сделан. Теперь ты не один.')">Я готов сказать это вслух</button>
+            <div class="action-feedback"></div>
+        </div>
+        <div class="survival-step">
+            <h3>2. Изоляция</h3><p>Удали контакты дилеров. Смени номер. В той среде ты не выживешь.</p>
+            <button class="action-btn" onclick="startDeleteTimer(this)">Удалить контакт дилера прямо сейчас</button>
+            <div class="action-feedback"></div>
+        </div>
+        <div class="survival-step">
+            <h3>3. Детокс</h3><p>Обратись к врачам. Ломка дома опасна. Капельницы очистят кровь за 3–5 дней.</p>
+        </div>
+        <div class="survival-step">
+            <h3>4. Реабилитация</h3><p>Нарколог снимет ломку. Психолог будет лечить голову год. Без терапии срыв гарантирован.</p>
+        </div>
+    </section>
+
+    
+    <footer>
+    <h3>ТИШИНУ МОЖНО ПРЕРВАТЬ</h3>
+    <p>Зависимость лечится. Мозг восстанавливается. Но только если ты признаешь, что уже не контролируешь процесс.</p>
+    
+    <a href="gallery.html" class="gallery-link">→ ПОСМОТРЕТЬ ГАЛЕРЕЮ РЕАЛЬНОСТИ</a>
+    
+    <a href="#" class="help-btn">[ПОЛУЧИТЬ АНОНИМНУЮ ПОМОЩЬ]</a>
+    
+    <br><br>
+    
+    <p style="font-size: 0.8rem; color: #666;">
+        Материалы носят информационный характер. Не являются медицинской диагностикой.<br>
+        Если вы или ваш близкий в кризисе: 8-800-XXX-XX-XX (Круглосуточно, бесплатно)
+    </p>
+
+    <div class="credits">
+        Работа выполнена: Мусаллямов Ильмир и Балашов Игорь
+    </div>
+</footer>
+<script src="js/main.js"></script> 
+</body> 
+</html>
